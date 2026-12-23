@@ -1,5 +1,5 @@
 ---
-name: traycer-skills-test-public-release-notes
+name: test-public-release-notes
 description: Use when writing release notes for the test team.
 ---
 
