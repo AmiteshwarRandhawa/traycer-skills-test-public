@@ -1,5 +1,5 @@
 ---
-name: traycer-skills-test-public-style-guide
+name: test-public-style-guide
 description: Use when checking the wording of a text for the test team.
 ---
 
